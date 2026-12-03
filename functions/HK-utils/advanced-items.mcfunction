@@ -1,0 +1,9 @@
+give @s command_block
+give @s chain_command_block
+give @s repeating_command_block
+give @s allow
+give @s deny
+give @s border_block
+give @s barrier
+give @s structure_block
+give @s structure_void
